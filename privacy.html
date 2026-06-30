@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de confidentialité — Floatune</title>
+  <meta name="description" content="Politique de confidentialité de Floatune (Remote for Deezer) : aucune donnée collectée, tout reste en local." />
+  <style>
+    :root { --bg:#0f0f14; --bg2:#1b1b22; --text:#fff; --muted:#a9a9b5; --accent:#b15bff; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 60px 24px 80px; }
+    a { color: var(--accent); }
+    h1 { font-size: 34px; letter-spacing: -.02em; margin-bottom: 8px; }
+    .updated { color: var(--muted); font-size: 14px; margin-bottom: 36px; }
+    h2 { font-size: 21px; margin: 34px 0 10px; }
+    p, li { color: #d7d7de; }
+    ul { margin: 10px 0 10px 22px; }
+    li { margin-bottom: 6px; }
+    .tldr { background: var(--bg2); border: 1px solid rgba(162,56,255,.25); border-radius: 12px; padding: 20px 24px; margin: 8px 0 10px; }
+    .tldr b { color: #fff; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,.08); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    .back { display: inline-block; margin-bottom: 28px; color: var(--muted); text-decoration: none; font-size: 14px; }
+    .back:hover { color: #fff; }
+    footer { color: var(--muted); font-size: 12px; margin-top: 48px; border-top: 1px solid rgba(255,255,255,.08); padding-top: 18px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="index.html">← Retour à l'accueil</a>
+    <h1>Politique de confidentialité</h1>
+    <p class="updated">Floatune — Remote for Deezer · Dernière mise à jour : <span id="date">2026</span></p>
+
+    <div class="tldr">
+      <b>En résumé :</b> Floatune ne collecte, ne stocke et ne transmet
+      <b>aucune donnée personnelle</b>. Il n'y a ni compte, ni tracking, ni
+      publicité, ni serveur. Tout fonctionne localement dans votre navigateur.
+    </div>
+
+    <h2>1. Données collectées</h2>
+    <p>
+      Aucune. Floatune ne collecte aucune information personnelle, ne crée aucun
+      profil, n'utilise aucun outil d'analyse (analytics) et ne place aucun
+      marqueur publicitaire.
+    </p>
+
+    <h2>2. Données stockées localement</h2>
+    <p>
+      L'extension enregistre uniquement vos <b>préférences d'affichage</b> au
+      moyen de l'API de stockage du navigateur (<code>chrome.storage.local</code>) :
+    </p>
+    <ul>
+      <li>le coin où vous placez la télécommande (haut/bas, gauche/droite) ;</li>
+      <li>l'état réduit ou non de la télécommande.</li>
+    </ul>
+    <p>
+      Ces données restent sur votre appareil, ne sont jamais envoyées nulle part,
+      et peuvent être effacées en supprimant l'extension.
+    </p>
+
+    <h2>3. Autorisations et leur usage</h2>
+    <table>
+      <tr><th>Autorisation</th><th>Pourquoi</th></tr>
+      <tr><td><code>storage</code></td><td>Mémoriser vos préférences d'affichage (position, mode réduit).</td></tr>
+      <tr><td>Accès à <code>deezer.com</code></td><td>Lire l'état de lecture (titre, artiste, lecture/pause) et envoyer les commandes au lecteur Deezer.</td></tr>
+      <tr><td>Accès à <code>dzcdn.net</code></td><td>Récupérer l'image de la pochette de l'album pour l'afficher.</td></tr>
+      <tr><td>Affichage sur les pages que vous visitez</td><td>Afficher la télécommande flottante par-dessus l'onglet actif. Le contenu des pages n'est ni lu ni modifié.</td></tr>
+    </table>
+
+    <h2>4. Partage avec des tiers</h2>
+    <p>
+      Aucune donnée n'étant collectée, rien n'est partagé, vendu ou transféré à
+      qui que ce soit. La pochette d'album est chargée directement depuis les
+      serveurs d'images de Deezer afin d'être affichée.
+    </p>
+
+    <h2>5. Sécurité</h2>
+    <p>
+      Floatune n'accède jamais à vos identifiants Deezer. Il agit uniquement sur
+      les commandes visibles du lecteur, comme si vous cliquiez vous-même.
+    </p>
+
+    <h2>6. Enfants</h2>
+    <p>L'extension ne s'adresse pas spécifiquement aux enfants et ne collecte aucune donnée les concernant.</p>
+
+    <h2>7. Modifications</h2>
+    <p>
+      Cette politique peut être mise à jour. La date en haut de page indique la
+      dernière révision.
+    </p>
+
+    <h2>8. Contact</h2>
+    <p>
+      Pour toute question : <a href="mailto:ton.email@exemple.com">ton.email@exemple.com</a>.
+    </p>
+
+    <footer>
+      Non affilié à Deezer. Deezer est une marque déposée de Deezer S.A.
+    </footer>
+  </div>
+  <script>
+    document.getElementById("date").textContent =
+      new Date().toLocaleDateString("fr-FR", { year: "numeric", month: "long" });
+  </script>
+</body>
+</html>

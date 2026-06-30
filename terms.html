@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conditions d'utilisation — Floatune</title>
+  <meta name="description" content="Conditions d'utilisation de Floatune (Remote for Deezer)." />
+  <style>
+    :root { --bg:#0f0f14; --bg2:#1b1b22; --text:#fff; --muted:#a9a9b5; --accent:#b15bff; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 60px 24px 80px; }
+    a { color: var(--accent); }
+    h1 { font-size: 34px; letter-spacing: -.02em; margin-bottom: 8px; }
+    .updated { color: var(--muted); font-size: 14px; margin-bottom: 36px; }
+    h2 { font-size: 21px; margin: 34px 0 10px; }
+    p, li { color: #d7d7de; }
+    ul { margin: 10px 0 10px 22px; }
+    li { margin-bottom: 6px; }
+    .back { display: inline-block; margin-bottom: 28px; color: var(--muted); text-decoration: none; font-size: 14px; }
+    .back:hover { color: #fff; }
+    footer { color: var(--muted); font-size: 12px; margin-top: 48px; border-top: 1px solid rgba(255,255,255,.08); padding-top: 18px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="index.html">← Retour à l'accueil</a>
+    <h1>Conditions d'utilisation</h1>
+    <p class="updated">Floatune — Remote for Deezer · Dernière mise à jour : <span id="date">2026</span></p>
+
+    <h2>1. Acceptation</h2>
+    <p>En installant et en utilisant Floatune, vous acceptez les présentes conditions.</p>
+
+    <h2>2. Description du service</h2>
+    <p>
+      Floatune est une extension de navigateur gratuite et indépendante qui
+      affiche une télécommande permettant de contrôler le lecteur web de Deezer
+      (lecture, pause, piste suivante/précédente, volume) depuis d'autres onglets.
+    </p>
+
+    <h2>3. Indépendance vis-à-vis de Deezer</h2>
+    <p>
+      Floatune n'est ni développé, ni approuvé, ni affilié par Deezer. « Deezer »
+      est une marque déposée de Deezer S.A. Toute référence à Deezer est faite à
+      des fins purement descriptives d'interopérabilité. L'extension dépend du
+      fonctionnement du site de Deezer et peut cesser de fonctionner si celui-ci
+      évolue.
+    </p>
+
+    <h2>4. Utilisation</h2>
+    <p>
+      Vous vous engagez à utiliser l'extension conformément aux conditions
+      d'utilisation de Deezer et aux lois en vigueur. Floatune ne contourne aucune
+      protection et ne donne accès à aucun contenu auquel vous n'auriez pas déjà
+      accès via votre propre compte/usage de Deezer.
+    </p>
+
+    <h2>5. Gratuité</h2>
+    <p>L'extension est fournie gratuitement, sans publicité.</p>
+
+    <h2>6. Absence de garantie</h2>
+    <p>
+      Le service est fourni « en l'état », sans garantie d'aucune sorte. L'auteur
+      ne saurait être tenu responsable d'un dysfonctionnement, d'une interruption
+      de service ou d'un dommage indirect lié à l'utilisation de l'extension.
+    </p>
+
+    <h2>7. Modifications</h2>
+    <p>
+      Ces conditions peuvent évoluer. La date en haut de page indique la dernière
+      révision.
+    </p>
+
+    <h2>8. Contact</h2>
+    <p>Pour toute question : <a href="mailto:ton.email@exemple.com">ton.email@exemple.com</a>.</p>
+
+    <footer>Non affilié à Deezer. Deezer est une marque déposée de Deezer S.A.</footer>
+  </div>
+  <script>
+    document.getElementById("date").textContent =
+      new Date().toLocaleDateString("fr-FR", { year: "numeric", month: "long" });
+  </script>
+</body>
+</html>
